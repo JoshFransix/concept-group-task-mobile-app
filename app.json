@@ -1,0 +1,21 @@
+{
+    "expo": {
+        "name": "Task Manager",
+        "slug": "concept-group-app",
+        "version": "1.0.0",
+        "orientation": "portrait",
+        "userInterfaceStyle": "light",
+        "newArchEnabled": true,
+        "platforms": [
+            "ios",
+            "android"
+        ],
+        "ios": {
+            "supportsTablet": true,
+            "bundleIdentifier": "com.conceptgroup.taskapp"
+        },
+        "android": {
+            "package": "com.conceptgroup.taskapp"
+        }
+    }
+}
