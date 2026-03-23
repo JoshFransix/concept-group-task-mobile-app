@@ -38,7 +38,9 @@ export default function App() {
       <StatusBar style="dark" />
 
       <View className="bg-white py-5 px-5 border-b border-gray-200">
-        <Text className="text-2xl font-semibold text-gray-900">Task Manager</Text>
+        <Text className="text-2xl font-semibold text-gray-900">
+          Task Manager
+        </Text>
       </View>
 
       <View className="flex-1 px-4">
@@ -82,25 +84,3 @@ export default function App() {
     </SafeAreaView>
   );
 }
-    justifyContent: "center",
-    alignItems: "center",
-  },
-  emptyText: {
-    textAlign: "center",
-    color: "#6b7280",
-    fontSize: 16,
-    marginTop: 40,
-  },
-  pagination: {
-    backgroundColor: "#fff",
-    paddingVertical: 12,
-    paddingHorizontal: 16,
-    borderTopWidth: 1,
-    borderTopColor: "#e5e7eb",
-  },
-  pageInfo: {
-    textAlign: "center",
-    color: "#6b7280",
-    fontSize: 14,
-  },
-});
